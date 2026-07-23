@@ -1,4 +1,4 @@
-# Week 1 Side Quest 1: Jenga!
+# Week 1 Side Quest 10: Custom Game
 
 ## Setup and Interaction Instructions
 
